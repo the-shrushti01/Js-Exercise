@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .eye{
+            cursor:pointer;
+            margin-left: -25px;
+        }
+    </style>
+</head>
+<body>
+
+Email: <input type="text" id="email"><br><br>
+
+Password: 
+<input type="password" id="password">
+<span class="eye" id="showPass">👁</span>
+<br><br>
+
+Confirm Password: 
+<input type="password" id="cpassword">
+<span class="eye" id="showCPass">👁</span>
+<br><br>
+
+<button id="btn">Submit</button>
+
+<script>
+$(document).ready(function(){
+
+    //  Show / Hide Password
+    $("#showPass").click(function(){
+        let type = $("#password").attr("type") == "password" ? "text" : "password";
+        $("#password").attr("type", type);
+    });
+
+    $(…
